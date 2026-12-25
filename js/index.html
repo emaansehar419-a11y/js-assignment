@@ -1,0 +1,87 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramadan Countdown</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="stars"></div>
+
+  <!-- Decorative Hanging Lanterns -->
+  <div class="lanterns">
+    <svg class="lantern" viewBox="0 0 64 140" fill="none">
+      <line x1="32" y1="0" x2="32" y2="35" stroke="#FFD700" stroke-width="2"/>
+      <path d="M22 35H42L48 50H16L22 35Z" fill="#D97706"/>
+      <rect x="18" y="50" width="28" height="45" rx="4" fill="#FBBF24" fill-opacity="0.85" stroke="#FFD700" stroke-width="2"/>
+      <path d="M16 95H48L38 112H26L16 95Z" fill="#D97706"/>
+      <circle cx="32" cy="118" r="4" fill="#FFD700"/>
+    </svg>
+
+    <svg class="lantern" viewBox="0 0 64 140" fill="none">
+      <line x1="32" y1="0" x2="32" y2="25" stroke="#FFD700" stroke-width="2"/>
+      <path d="M22 25H42L48 40H16L22 25Z" fill="#D97706"/>
+      <rect x="18" y="40" width="28" height="45" rx="4" fill="#FBBF24" fill-opacity="0.85" stroke="#FFD700" stroke-width="2"/>
+      <path d="M16 85H48L38 102H26L16 85Z" fill="#D97706"/>
+      <circle cx="32" cy="108" r="4" fill="#FFD700"/>
+    </svg>
+  </div>
+
+  <div class="container">
+    <!-- Crescent Moon SVG -->
+    <svg class="moon-icon" viewBox="0 0 64 64" fill="none">
+      <path d="M44.5 46.5C31.5 46.5 21 36 21 23C21 15.8 24.2 9.4 29.3 5.1C16.7 6.5 7 17.2 7 30.2C7 44.2 18.3 55.5 32.3 55.5C43.1 55.5 52.3 48.7 56 39.2C52.7 43.7 48.8 46.5 44.5 46.5Z" fill="#FFD700"/>
+      <polygon points="48,14 50,19 55,19 51,22 52.5,27 48,24 43.5,27 45,22 41,19 46,19" fill="#FFD700"/>
+    </svg>
+
+    <div id="countdown-section">
+      <h1>Ramadan Countdown</h1>
+      <p class="subtitle">Counting down the blessed moments until Ramadan 2027</p>
+
+      <div class="countdown-grid">
+        <div class="time-box">
+          <span class="number" id="months">00</span>
+          <span class="label">Months</span>
+        </div>
+        <div class="time-box">
+          <span class="number" id="weeks">00</span>
+          <span class="label">Weeks</span>
+        </div>
+        <div class="time-box">
+          <span class="number" id="days">00</span>
+          <span class="label">Days</span>
+        </div>
+        <div class="time-box">
+          <span class="number" id="hours">00</span>
+          <span class="label">Hours</span>
+        </div>
+        <div class="time-box">
+          <span class="number" id="minutes">00</span>
+          <span class="label">Minutes</span>
+        </div>
+        <div class="time-box">
+          <span class="number" id="seconds">00</span>
+          <span class="label">Seconds</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shown when countdown ends -->
+    <div class="mubarak-message" id="mubarak-section">
+      <h2>Ramadan Mubarak!</h2>
+      <p>May this holy month bring peace, blessings, and happiness to you and your family.</p>
+    </div>
+  </div>
+
+
+
+
+</body>
+<script src="app.js"></script>
+</html>

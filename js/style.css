@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1b2735 0%, #090a0f 100%);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow-x: hidden;
+  position: relative;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Twinkling Stars Background */
+.stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background-image: 
+    radial-gradient(2px 2px at 20px 30px, #ffd700, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 80px 120px, #ffffff, rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 150px 60px, #ffd700, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 250px 180px, #ffffff, rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 320px 40px, #ffd700, rgba(0,0,0,0));
+  background-size: 350px 250px;
+  opacity: 0.6;
+  z-index: 0;
+}
+
+/* Hanging Lanterns */
+.lanterns {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 30px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.lantern {
+  width: 45px;
+  animation: swing 3.5s ease-in-out infinite alternate;
+  transform-origin: top center;
+}
+
+.lantern:nth-child(2) {
+  width: 35px;
+  animation-delay: 1s;
+}
+
+@keyframes swing {
+  0% { transform: rotate(-6deg); }
+  100% { transform: rotate(6deg); }
+}
+
+/* Main Container */
+.container {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 215, 0, 0.25);
+  border-radius: 20px;
+  padding: 40px 25px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+/* Crescent Moon SVG */
+.moon-icon {
+  width: 75px;
+  height: 75px;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.6));
+}
+
+h1 {
+  font-family: 'Cinzel Decorative', cursive;
+  font-size: 2.5rem;
+  color: #ffd700;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+p.subtitle {
+  color: #cbd5e1;
+  font-size: 1rem;
+  margin-bottom: 35px;
+}
+
+/* Countdown Grid */
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.time-box {
+  background: linear-gradient(145deg, rgba(16, 37, 66, 0.9), rgba(9, 20, 38, 0.9));
+  border: 1px solid rgba(255, 215, 0, 0.35);
+  border-radius: 14px;
+  padding: 20px 10px;
+  transition: transform 0.3s ease;
+}
+
+.time-box:hover {
+  transform: translateY(-5px);
+  border-color: #ffd700;
+}
+
+.number {
+  display: block;
+  font-size: 2.3rem;
+  font-weight: 600;
+  color: #ffd700;
+}
+
+.label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #e2e8f0;
+  margin-top: 5px;
+}
+
+/* Ramadan Mubarak Message */
+.mubarak-message {
+  display: none;
+  padding: 30px 10px;
+}
+
+.mubarak-message h2 {
+  font-family: 'Cinzel Decorative', cursive;
+  font-size: 3rem;
+  color: #ffd700;
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.7);
+  margin-bottom: 15px;
+}
+
+.mubarak-message p {
+  font-size: 1.15rem;
+  color: #f8fafc;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+  h1 { font-size: 1.8rem; }
+  .number { font-size: 1.8rem; }
+  .countdown-grid { grid-template-columns: repeat(2, 1fr); }
+  .mubarak-message h2 { font-size: 2.2rem; }
+}
